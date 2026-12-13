@@ -1,0 +1,60 @@
+# Sinatrio Happy Triaji
+
+**Informatics Undergraduate at Universitas Kristen Duta Wacana (UKDW)** · Yogyakarta, Indonesia
+
+I build structured desktop applications in **Java**, web backends in **Python**, and applied **computer vision** models with a focus on clean architecture and maintainable code.
+
+---
+
+## Featured Projects
+
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| [**Agri Vision**](https://github.com/sinatriohappy/agri_vision) | Rice leaf disease detection web app achieving **95.36% validation accuracy** across 4 classes using MobileNetV2 transfer learning, paired with organic treatment recommendations aligned with UN SDG 2. | `Python` `TensorFlow` `MobileNetV2` `Flask` `Tailwind CSS` |
+| [**DailyDose Inventory**](https://github.com/sinatriohappy/dailydoseinventory) | Desktop Inventory & Point-of-Sale (POS) system built with MVC + DAO + Singleton architecture, polymorphic product models, real-time low-stock alerts, profit analytics, and Admin/Staff role-based access control. | `Java 21` `JavaFX` `SQLite` `Maven` |
+
+---
+
+## Core Stack & Tools
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java_21-18181B?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=white)
+
+**Frameworks & Machine Learning**
+
+![JavaFX](https://img.shields.io/badge/JavaFX-18181B?style=flat-square&logo=openjdk&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-18181B?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-18181B?style=flat-square&logo=keras&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Data & Tooling**
+
+![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=white)
+![Maven](https://img.shields.io/badge/Apache_Maven-18181B?style=flat-square&logo=apachemaven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
+
+---
+
+## Engineering Focus
+
+- **Software Architecture & OOP:** Designing modular desktop and backend systems using MVC, DAO, Singleton, and role-based access control.
+- **Applied Computer Vision:** Training transfer-learning image classifiers and serving real-time inference behind lightweight REST endpoints.
+- **Maintainable Delivery:** Writing clean documentation, reproducible local setups, and structured relational schemas.
+
+---
+
+## Connect
+
+Open to software engineering internships, collaborative student projects, and applied AI builds.
+
+<!-- Add your LinkedIn, Portfolio, or Email badges below whenever ready:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
+-->
+
+[![GitHub](https://img.shields.io/badge/GitHub-@sinatriohappy-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/sinatriohappy)
