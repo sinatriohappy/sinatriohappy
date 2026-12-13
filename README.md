@@ -10,8 +10,16 @@ I build structured desktop applications in **Java**, web backends in **Python**,
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| [**Agri Vision**](https://github.com/sinatriohappy/agri_vision) | Rice leaf disease detection web app achieving **95.36% validation accuracy** across 4 classes using MobileNetV2 transfer learning, paired with organic treatment recommendations aligned with UN SDG 2. | `Python` `TensorFlow` `MobileNetV2` `Flask` `Tailwind CSS` |
-| [**DailyDose Inventory**](https://github.com/sinatriohappy/dailydoseinventory) | Desktop Inventory & Point-of-Sale (POS) system built with MVC + DAO + Singleton architecture, polymorphic product models, real-time low-stock alerts, profit analytics, and Admin/Staff role-based access control. | `Java 21` `JavaFX` `SQLite` `Maven` |
+| [**Agri Vision**](https://github.com/sinatriohappy/agri_vision) | Rice leaf disease detection web app achieving **95.36% validation accuracy** across 4 classes using MobileNetV2 transfer learning, paired with organic treatment recommendations aligned with UN SDG 2, Docker support, and pytest API coverage. | `Python` `TensorFlow` `MobileNetV2` `Flask` `Docker` |
+| [**DailyDose Inventory**](https://github.com/sinatriohappy/dailydoseinventory) | Desktop Inventory & Point-of-Sale (POS) system built with MVC + DAO + Singleton architecture, polymorphic product models, real-time low-stock alerts, profit analytics, RBAC (`Admin` vs `Staf`), and JUnit 5 tests. | `Java 21` `JavaFX` `SQLite` `Maven` `JUnit 5` |
+
+---
+
+## Open Source & Collaboration
+
+- [**reillywalter/win-dev-doctor**](https://github.com/reillywalter/win-dev-doctor/pull/503) — Added the `tesseract` OCR availability check plugin and mocked unit test suite (`Python`, `pytest`).
+- [**UnBBayes/unbbayes**](https://github.com/UnBBayes/unbbayes/pull/1664) — Enhanced the Windows launcher (`unbbayes.bat`) to honour `JAVA_HOME` and `JAVA_OPTS` in parity with `unbbayes.sh` (`Java`, `Windows`).
+- [**nobelynndoi/RajaAseli**](https://github.com/nobelynndoi/RajaAseli) — Contributed Admin Dashboard, schedule management, settings workflows, and JUnit tests for keyword matching and natural date parsing (`JavaFX`).
 
 ---
 
@@ -36,6 +44,9 @@ I build structured desktop applications in **Java**, web backends in **Python**,
 
 ![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=white)
 ![Maven](https://img.shields.io/badge/Apache_Maven-18181B?style=flat-square&logo=apachemaven&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/pytest-18181B?style=flat-square&logo=pytest&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-18181B?style=flat-square&logo=junit5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
 
