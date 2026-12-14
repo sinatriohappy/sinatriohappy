@@ -17,8 +17,10 @@ I build structured desktop applications in **Java**, web backends in **Python**,
 
 ## Open Source & Collaboration
 
-- [**reillywalter/win-dev-doctor**](https://github.com/reillywalter/win-dev-doctor/pull/503) — Added the `tesseract` OCR availability check plugin and mocked unit test suite (`Python`, `pytest`).
-- [**UnBBayes/unbbayes**](https://github.com/UnBBayes/unbbayes/pull/1664) — Enhanced the Windows launcher (`unbbayes.bat`) to honour `JAVA_HOME` and `JAVA_OPTS` in parity with `unbbayes.sh` (`Java`, `Windows`).
+- [**reillywalter/win-dev-doctor**](https://github.com/reillywalter/win-dev-doctor/pull/503) *(Merged)* — Added the `tesseract` OCR availability check plugin and mocked unit test suite (`Python`, `pytest`).
+- [**UnBBayes/unbbayes**](https://github.com/UnBBayes/unbbayes/pull/1664) *(Merged)* — Enhanced the Windows launcher (`unbbayes.bat`) to honour `JAVA_HOME` and `JAVA_OPTS` in parity with `unbbayes.sh` (`Java`, `Windows`).
+- [**getsotto/sotto-access**](https://github.com/getsotto/sotto-access/pull/190) — Added strict argument validation, usage output on `stderr` (exit `2`), and shell test coverage for the release tag checker (`Bash`).
+- [**ahsanishaq721/rtlprint**](https://github.com/ahsanishaq721/rtlprint/pull/8) — Fixed `wrap()` to break oversized non-Arabic words across receipt lines while preserving combining-mark clusters and protecting Arabic cursive joining (`Python`, `HarfBuzz`).
 - [**nobelynndoi/RajaAseli**](https://github.com/nobelynndoi/RajaAseli) — Contributed Admin Dashboard, schedule management, settings workflows, and JUnit tests for keyword matching and natural date parsing (`JavaFX`).
 
 ---
